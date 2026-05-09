@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Ejercicio 1</title>
+</head>
+<body style="background-color: #f0f0f0; font-family: Arial, sans-serif;; display: flex; justify-content: center; padding-top: 50px;">
+    <div style="background: white; padding: 30px; border-radius: 8px; width: 300px; box-shadow: 0 4px 10px rgba(0,0,0,0.1);">
+        <h2>Notas</h2>
+        <form method="POST">
+           <label for="nota1">Nota 1:</label><br>
+<input type="number" id="nota1" name="nota1" min="10" max="70" required
+style="width: 100%; margin-bottom: 10px;"><br>
+
+<label for="nota2">Nota 2:</label><br>
+<input type="number" id="nota2" name="nota2" min="10" max="70" required
+style="width: 100%; margin-bottom: 10px;"><br>
+
+<label for="nota3">Nota 3:</label><br>
+<input type="number" id="nota3" name="nota3" min="10" max="70" required
+style="width: 100%; margin-bottom: 10px;"><br>
+
+<label for="asistencia">Asistencia (%):</label><br>
+<input type="number" id="asistencia" name="asistencia" min="0" max="100" required
+style="width: 100%; margin-bottom: 10px;"><br>
+
+<button type="submit"
+style="background-color: #007bff; color: white; border: none; padding: 10px; width: 100%; cursor: pointer;">
+Calcular
+</button>
+        </form>
+        {% if promedio is not none %}
+            <p>Promedio: {{ promedio }}</p>
+            <p>Estado: <strong>{{ estado }}</strong></p>
+        {% endif %}
+        <br><a href="/">Volver al menú</a>
+    </div>
+</body>
+</html>
